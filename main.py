@@ -1,7 +1,7 @@
 import os
 
 ENTRY = "Quick fix update: day three, 214 files changed, the button works, and I've renamed the rewrite 'the original plan' so nobody panics."
-MAX_CHARS = 280  # the gate accepts 1..280 characters
+MAX_CHARS = 280  # gate: 1..280 characters
 
 
 def entry_text():
